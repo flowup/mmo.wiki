@@ -16,3 +16,6 @@
  UberCoolAPI/$ mmo add service auth
 ```
 ## start development mode (rebuild and restart on save)
+```bash
+ UberCoolAPI/$ mmo gen
+```
