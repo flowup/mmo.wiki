@@ -14,10 +14,10 @@
 for add new service move to project
 ```bash
  $ cd UberCoolAPI
- UberCoolAPI/$ mmo add service auth
+ $ mmo add service auth
 ```
-## start development mode (rebuild and restart on save)
+## using plugins
 when you add some plugins to mmo.yaml, you can run it by
 ```bash
- UberCoolAPI/$ mmo gen
+ $ mmo gen
 ```
