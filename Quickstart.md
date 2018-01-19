@@ -1,6 +1,6 @@
 ## prerequisites
-- Go 1.9 [golang.org](https://golang.org/dl/)
-- Docker [docker.com](https://docs.docker.com/engine/installation/)
+- [Go 1.9](https://golang.org/dl/)
+- [Docker](https://docs.docker.com/engine/installation/)
 
 ## installation
 ```bash
