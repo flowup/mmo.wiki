@@ -1,1 +1,1 @@
- sad
+The following sections describe the logging environment and provide an overview of the logging process.
