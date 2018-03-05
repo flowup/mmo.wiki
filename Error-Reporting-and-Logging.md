@@ -1,1 +1,1 @@
-The following sections describe the logging environment and provide an overview of the logging process.
+The following sections describe the logging and error standard and provide an overview of the this process.
