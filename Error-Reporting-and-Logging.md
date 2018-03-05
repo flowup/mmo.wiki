@@ -17,7 +17,7 @@ log.Infof("Project %s was created", arg)
 log.Warnln("Initializing mmo in an existing folder. Do you want to proceed? [y/n]: ")
 log.Error(err)
 ```
-Logrus also offers many features like a `log.WithFields` where we can define helper properties, which give us better overview. Example of using this feature:
+Logrus also offers many features like a `log.WithFields` where we can define helper properties, which give us better overview above function. Example of using this feature:
 ```go
 func debug(c *cli.Context, message string) {
 	if c.GlobalBool("debug") {
