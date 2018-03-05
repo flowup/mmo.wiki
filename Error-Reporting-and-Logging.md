@@ -31,3 +31,7 @@ func debug(c *cli.Context, message string) {
 	}).Debugln(message)
 }
 ```
+Important parameters to be logged include:
+* input arguments
+* flags
+* commands
